@@ -1,0 +1,27 @@
+# ninja log v7
+4	34	1777662248525965377	reader_autogen/timestamp	a4d5b78308152834
+4	34	1777662248525965377	reader_autogen/mocs_compilation.cpp	a4d5b78308152834
+4	34	1777662248525965377	/home/chvl/reader/build/Desktop-Debug/reader_autogen/timestamp	a4d5b78308152834
+4	34	1777662248525965377	/home/chvl/reader/build/Desktop-Debug/reader_autogen/mocs_compilation.cpp	a4d5b78308152834
+276	3704	1777661161070971015	CMakeFiles/reader.dir/reader_autogen/mocs_compilation.cpp.o	e3cf508c9c978358
+278	3519	1777661161072971015	CMakeFiles/reader.dir/main.cpp.o	331c868652b24345
+34	2068	1777662248555965377	CMakeFiles/reader.dir/mainwindow.cpp.o	9ba91384fd94476a
+2068	2309	1777662250589965366	reader	d5008527fcb8c053
+3	35	1777662362479964786	reader_autogen/timestamp	a4d5b78308152834
+3	35	1777662362479964786	reader_autogen/mocs_compilation.cpp	a4d5b78308152834
+3	35	1777662362479964786	/home/chvl/reader/build/Desktop-Debug/reader_autogen/timestamp	a4d5b78308152834
+3	35	1777662362479964786	/home/chvl/reader/build/Desktop-Debug/reader_autogen/mocs_compilation.cpp	a4d5b78308152834
+35	2058	1777662362511964786	CMakeFiles/reader.dir/mainwindow.cpp.o	9ba91384fd94476a
+2058	2257	1777662364534964775	reader	d5008527fcb8c053
+3	34	1777662577580963671	reader_autogen/timestamp	a4d5b78308152834
+3	34	1777662577580963671	reader_autogen/mocs_compilation.cpp	a4d5b78308152834
+3	34	1777662577580963671	/home/chvl/reader/build/Desktop-Debug/reader_autogen/timestamp	a4d5b78308152834
+3	34	1777662577580963671	/home/chvl/reader/build/Desktop-Debug/reader_autogen/mocs_compilation.cpp	a4d5b78308152834
+34	2189	1777662577611963671	CMakeFiles/reader.dir/mainwindow.cpp.o	9ba91384fd94476a
+2189	2426	1777662579766963659	reader	d5008527fcb8c053
+4	32	1777662712485962971	reader_autogen/timestamp	a4d5b78308152834
+4	32	1777662712485962971	reader_autogen/mocs_compilation.cpp	a4d5b78308152834
+4	32	1777662712485962971	/home/chvl/reader/build/Desktop-Debug/reader_autogen/timestamp	a4d5b78308152834
+4	32	1777662712485962971	/home/chvl/reader/build/Desktop-Debug/reader_autogen/mocs_compilation.cpp	a4d5b78308152834
+32	1983	1777662712513962971	CMakeFiles/reader.dir/mainwindow.cpp.o	9ba91384fd94476a
+1983	2191	1777662714464962961	reader	d5008527fcb8c053
